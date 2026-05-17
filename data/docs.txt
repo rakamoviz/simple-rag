@@ -1,0 +1,8 @@
+# data/docs.txt
+
+LangChain is a framework for building applications with LLMs.
+
+Retrieval Augmented Generation (RAG) combines retrieval and generation
+to improve factual accuracy.
+
+Ollama allows running LLMs locally.
